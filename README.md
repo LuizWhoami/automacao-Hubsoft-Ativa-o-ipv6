@@ -63,7 +63,7 @@ pip install.
    pyautogui
    pandas
    pyperclip
-
+  
 #Esse codigo ainda existe algumas pendencias de casos que podem interferir no processo do bot
 
 1. Problemas que podem ocorrer
